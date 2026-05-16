@@ -1,0 +1,22 @@
+{
+  "name": "carthire-whatsapp",
+  "version": "2.0.0",
+  "description": "CartHire WhatsApp · Twilio + multi-agent OpenAI orchestrator (optional list picker UI)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "start:agents": "node src/index.js",
+    "dev:agents": "node --watch src/index.js",
+    "create:list-content": "node scripts/create-cartire-list-content.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "twilio": "^5.4.2"
+  }
+}
